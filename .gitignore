@@ -11,3 +11,6 @@ url
 eshell
 projectile-bookmarks.eld
 smex-items
+eln-cache/
+ido.last
+vimish-fold/
