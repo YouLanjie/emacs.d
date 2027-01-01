@@ -1,4 +1,4 @@
-;;; init-open-files.el -- 设置emcas的按键设置
+;;; init-open-files.el -- 设置emcas的按键设置 -*- lexical-binding: t; -*-
 ;;; Commentary:
 ;;; Code:
 

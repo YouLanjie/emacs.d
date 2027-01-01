@@ -1,9 +1,9 @@
 ;;; init-custom.el --- 通过接口产生的配置保存        -*- lexical-binding: t; -*-
 
-;; Copyright (C) 2023  
+;; Copyright (C) 2023
 
 ;; Author:  <youlanjie@Chglish>
-;; Keywords: 
+;; Keywords: local
 
 ;; This program is free software; you can redistribute it and/or modify
 ;; it under the terms of the GNU General Public License as published by

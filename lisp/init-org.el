@@ -1,4 +1,4 @@
-;;; init-org.el -- 设置emcas的基本设置
+;;; init-org.el -- 设置emcas的基本设置 -*- lexical-binding: t; -*-
 ;;; Commentary:
 ;;; Code:
 

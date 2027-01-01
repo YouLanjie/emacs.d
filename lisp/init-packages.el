@@ -1,4 +1,4 @@
-;;; init-packages.el -- 加载插件
+;;; init-packages.el -- 加载插件  -*- lexical-binding: t -*-
 ;;; Commentary:
 ;;; Code:
 
@@ -140,9 +140,9 @@
   ;; 定义和它有关的功能的 leader key
   (define-key projectile-mode-map (kbd "C-c p") 'projectile-command-map))
 ;; git管理工具
-(use-package magit
-  :bind
-  ("C-c m" . magit))
+; (use-package magit
+;   :bind
+;   ("C-c m" . magit))
 ;; 窗口数字编号
 (use-package window-numbering
   :init (window-numbering-mode))
